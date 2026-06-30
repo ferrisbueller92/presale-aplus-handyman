@@ -1,0 +1,49 @@
+/* A+ Handyman Services — design tokens. Clean, friendly, capable "top marks" energy.
+   Grounded: Ray (owner, named in every review), Eastern Suburbs / Eastlakes, painting +
+   installs + repairs + re-grouting + appliance fixes + maintenance — no logo, no website.
+   Concept = the "A+" grade in the real business name → green-tick "top marks" motif.
+   DISTINCT from all prior builds (cafes = warm/coral/sage; fencing = steel-blue + amber):
+   A+ = warm white + deep ink-navy + fresh tick-green, Plus Jakarta Sans, checkmark/grade device. */
+:root{
+  /* palette — clean, trustworthy, fresh */
+  --paper:    #F7F6F1;   /* warm off-white ground */
+  --paper-2:  #FFFFFF;
+  --sand:     #EFE9DD;   /* soft warm surface */
+  --green:    #15A35A;   /* fresh tick-green — pass / accent / CTA */
+  --green-deep:#0E7A42;
+  --green-ink:#0A5530;
+  --navy:     #1B2A3A;   /* deep ink-navy — dark bands */
+  --navy-deep:#121E2A;
+  --ink:      #16181C;   /* near-black text */
+  --ink-soft: #5A6068;
+  --line:     rgba(22,24,28,.14);
+  --line-soft:rgba(22,24,28,.07);
+  --line-light:rgba(247,246,241,.18);
+
+  /* type */
+  --f-display:"Plus Jakarta Sans","Helvetica Neue",Arial,sans-serif;  /* friendly, modern, confident */
+  --f-body:   "Plus Jakarta Sans","Helvetica Neue",Arial,sans-serif;
+  --t-hero: clamp(2.8rem, 7vw, 5.8rem);
+  --t-h2:   clamp(1.9rem, 4.2vw, 3.3rem);
+  --t-h3:   clamp(1.15rem, 1.8vw, 1.45rem);
+  --t-mega: clamp(2.8rem, 10vw, 8rem);
+  --t-body: 1.06rem;
+  --t-kicker:.74rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7.5rem);
+  --maxw:1180px;
+
+  /* radii — soft, friendly, approachable */
+  --r-sm:10px; --r-md:16px; --r-lg:22px; --r-pill:999px;
+
+  /* shadows */
+  --shadow-soft: 0 24px 56px -28px rgba(18,30,42,.4);
+  --shadow-card: 0 14px 32px -18px rgba(18,30,42,.26);
+  --shadow-pop:  0 10px 22px -12px rgba(14,122,66,.45);
+
+  /* motion */
+  --dur:.5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
